@@ -1,0 +1,63 @@
+chiave,fonte,codice_istat,regione,nome_nella_fonte
+ITC1,D1-D6,1,Piemonte,Piemonte
+ITC2,D1-D6,2,Valle d'Aosta/Vallée d'Aoste,Valle d'Aosta / Vallée d'Aoste
+ITC4,D1-D6,3,Lombardia,Lombardia
+ITDA,D1-D6,4,Trentino-Alto Adige/Südtirol,Trentino Alto Adige / Südtirol
+ITD3,D1-D6,5,Veneto,Veneto
+ITD4,D1-D6,6,Friuli-Venezia Giulia,Friuli-Venezia Giulia
+ITC3,D1-D6,7,Liguria,Liguria
+ITD5,D1-D6,8,Emilia-Romagna,Emilia-Romagna
+ITE1,D1-D6,9,Toscana,Toscana
+ITE2,D1-D6,10,Umbria,Umbria
+ITE3,D1-D6,11,Marche,Marche
+ITE4,D1-D6,12,Lazio,Lazio
+ITF1,D1-D6,13,Abruzzo,Abruzzo
+ITF2,D1-D6,14,Molise,Molise
+ITF3,D1-D6,15,Campania,Campania
+ITF4,D1-D6,16,Puglia,Puglia
+ITF5,D1-D6,17,Basilicata,Basilicata
+ITF6,D1-D6,18,Calabria,Calabria
+ITG1,D1-D6,19,Sicilia,Sicilia
+ITG2,D1-D6,20,Sardegna,Sardegna
+PIEMONTE,D7,1,Piemonte,PIEMONTE
+VALLE D'AOSTA,D7,2,Valle d'Aosta/Vallée d'Aoste,VALLE D'AOSTA
+LOMBARDIA,D7,3,Lombardia,LOMBARDIA
+Provincia autonoma di BOLZANO,D7,4,Trentino-Alto Adige/Südtirol,Provincia autonoma di BOLZANO
+Provincia autonoma di TRENTO,D7,4,Trentino-Alto Adige/Südtirol,Provincia autonoma di TRENTO
+VENETO,D7,5,Veneto,VENETO
+FRIULI VENEZIA GIULIA,D7,6,Friuli-Venezia Giulia,FRIULI VENEZIA GIULIA
+LIGURIA,D7,7,Liguria,LIGURIA
+EMILIA ROMAGNA,D7,8,Emilia-Romagna,EMILIA ROMAGNA
+TOSCANA,D7,9,Toscana,TOSCANA
+UMBRIA,D7,10,Umbria,UMBRIA
+MARCHE,D7,11,Marche,MARCHE
+LAZIO,D7,12,Lazio,LAZIO
+ABRUZZO,D7,13,Abruzzo,ABRUZZO
+MOLISE,D7,14,Molise,MOLISE
+CAMPANIA,D7,15,Campania,CAMPANIA
+PUGLIA,D7,16,Puglia,PUGLIA
+BASILICATA,D7,17,Basilicata,BASILICATA
+CALABRIA,D7,18,Calabria,CALABRIA
+SICILIA,D7,19,Sicilia,SICILIA
+SARDEGNA,D7,20,Sardegna,SARDEGNA
+ITC1,D8-D9,1,Piemonte,NUTS2 2021 dell'elenco dei comuni (Piemonte)
+ITC2,D8-D9,2,Valle d'Aosta/Vallée d'Aoste,NUTS2 2021 dell'elenco dei comuni (Valle d'Aosta/Vallée d'Aoste)
+ITC4,D8-D9,3,Lombardia,NUTS2 2021 dell'elenco dei comuni (Lombardia)
+ITH1,D8-D9,4,Trentino-Alto Adige/Südtirol,NUTS2 2021 dell'elenco dei comuni (Bolzano/Bozen)
+ITH2,D8-D9,4,Trentino-Alto Adige/Südtirol,NUTS2 2021 dell'elenco dei comuni (Trento)
+ITH3,D8-D9,5,Veneto,NUTS2 2021 dell'elenco dei comuni (Veneto)
+ITH4,D8-D9,6,Friuli-Venezia Giulia,NUTS2 2021 dell'elenco dei comuni (Friuli-Venezia Giulia)
+ITC3,D8-D9,7,Liguria,NUTS2 2021 dell'elenco dei comuni (Liguria)
+ITH5,D8-D9,8,Emilia-Romagna,NUTS2 2021 dell'elenco dei comuni (Emilia-Romagna)
+ITI1,D8-D9,9,Toscana,NUTS2 2021 dell'elenco dei comuni (Toscana)
+ITI2,D8-D9,10,Umbria,NUTS2 2021 dell'elenco dei comuni (Umbria)
+ITI3,D8-D9,11,Marche,NUTS2 2021 dell'elenco dei comuni (Marche)
+ITI4,D8-D9,12,Lazio,NUTS2 2021 dell'elenco dei comuni (Lazio)
+ITF1,D8-D9,13,Abruzzo,NUTS2 2021 dell'elenco dei comuni (Abruzzo)
+ITF2,D8-D9,14,Molise,NUTS2 2021 dell'elenco dei comuni (Molise)
+ITF3,D8-D9,15,Campania,NUTS2 2021 dell'elenco dei comuni (Campania)
+ITF4,D8-D9,16,Puglia,NUTS2 2021 dell'elenco dei comuni (Puglia)
+ITF5,D8-D9,17,Basilicata,NUTS2 2021 dell'elenco dei comuni (Basilicata)
+ITF6,D8-D9,18,Calabria,NUTS2 2021 dell'elenco dei comuni (Calabria)
+ITG1,D8-D9,19,Sicilia,NUTS2 2021 dell'elenco dei comuni (Sicilia)
+ITG2,D8-D9,20,Sardegna,NUTS2 2021 dell'elenco dei comuni (Sardegna)
