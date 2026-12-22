@@ -1,0 +1,41 @@
+"codice_istat","periodo","periodo_label","regione","REF_AREA","codice_nuts2_2021","wikidata_uri","partenze_18_39","partenze_tot","italiani_18_39","italiani_tot","pct_giovani_partenze","pct_giovani_residenti","diff_pp","rapporto_squilibrio"
+1,2015,"2015-2019","Piemonte","ITC1","ITC1","http://www.wikidata.org/entity/Q1216",57577,130329,4042926,19777409,44.18,20.44,23.74,2.16
+1,2020,"2020-2024","Piemonte","ITC1","ITC1","http://www.wikidata.org/entity/Q1216",65278,137411,3905729,19256031,47.51,20.28,27.22,2.34
+2,2015,"2015-2019","Valle d'Aosta/Vallée d'Aoste","ITC2","ITC2","http://www.wikidata.org/entity/Q1222",2669,6335,125358,591982,42.13,21.18,20.96,1.99
+2,2020,"2020-2024","Valle d'Aosta/Vallée d'Aoste","ITC2","ITC2","http://www.wikidata.org/entity/Q1222",2967,6722,120021,576926,44.14,20.8,23.34,2.12
+3,2015,"2015-2019","Lombardia","ITC4","ITC4","http://www.wikidata.org/entity/Q1210",124761,284011,9634644,44308171,43.93,21.74,22.18,2.02
+3,2020,"2020-2024","Lombardia","ITC4","ITC4","http://www.wikidata.org/entity/Q1210",142904,313746,9517672,44066069,45.55,21.6,23.95,2.11
+4,2015,"2015-2019","Trentino-Alto Adige/Südtirol","ITDA","ITH1/ITH2","http://www.wikidata.org/entity/Q1237",18491,33036,1142626,4853059,55.97,23.54,32.43,2.38
+4,2020,"2020-2024","Trentino-Alto Adige/Südtirol","ITDA","ITH1/ITH2","http://www.wikidata.org/entity/Q1237",21713,38750,1136629,4887124,56.03,23.26,32.78,2.41
+5,2015,"2015-2019","Veneto","ITD3","ITH3","http://www.wikidata.org/entity/Q1243",61587,127916,4721893,22045321,48.15,21.42,26.73,2.25
+5,2020,"2020-2024","Veneto","ITD3","ITH3","http://www.wikidata.org/entity/Q1243",68117,131250,4588516,21810678,51.9,21.04,30.86,2.47
+6,2015,"2015-2019","Friuli-Venezia Giulia","ITD4","ITH4","http://www.wikidata.org/entity/Q1250",20266,40333,1118065,5558331,50.25,20.12,30.13,2.5
+6,2020,"2020-2024","Friuli-Venezia Giulia","ITD4","ITH4","http://www.wikidata.org/entity/Q1250",20298,39059,1067584,5419474,51.97,19.7,32.27,2.64
+7,2015,"2015-2019","Liguria","ITC3","ITC3","http://www.wikidata.org/entity/Q1256",24572,60559,1313796,7081005,40.58,18.55,22.02,2.19
+7,2020,"2020-2024","Liguria","ITC3","ITC3","http://www.wikidata.org/entity/Q1256",26136,61524,1276758,6828301,42.48,18.7,23.78,2.27
+8,2015,"2015-2019","Emilia-Romagna","ITD5","ITH5","http://www.wikidata.org/entity/Q1263",59247,134852,4023820,19621167,43.93,20.51,23.43,2.14
+8,2020,"2020-2024","Emilia-Romagna","ITD5","ITH5","http://www.wikidata.org/entity/Q1263",67574,144099,3996074,19453277,46.89,20.54,26.35,2.28
+9,2015,"2015-2019","Toscana","ITE1","ITI1","http://www.wikidata.org/entity/Q1273",45200,98172,3416852,16664788,46.04,20.5,25.54,2.25
+9,2020,"2020-2024","Toscana","ITE1","ITI1","http://www.wikidata.org/entity/Q1273",50257,103955,3263054,16301316,48.34,20.02,28.33,2.42
+10,2015,"2015-2019","Umbria","ITE2","ITI2","http://www.wikidata.org/entity/Q1280",14072,30306,840018,3937730,46.43,21.33,25.1,2.18
+10,2020,"2020-2024","Umbria","ITE2","ITI2","http://www.wikidata.org/entity/Q1280",15102,30853,786732,3852155,48.95,20.42,28.53,2.4
+11,2015,"2015-2019","Marche","ITE3","ITI3","http://www.wikidata.org/entity/Q1279",23162,48395,1529277,6995692,47.86,21.86,26.0,2.19
+11,2020,"2020-2024","Marche","ITE3","ITI3","http://www.wikidata.org/entity/Q1279",24989,48637,1424954,6816147,51.38,20.91,30.47,2.46
+12,2015,"2015-2019","Lazio","ITE4","ITI4","http://www.wikidata.org/entity/Q1282",76726,171560,5872058,25832999,44.72,22.73,21.99,1.97
+12,2020,"2020-2024","Lazio","ITE4","ITI4","http://www.wikidata.org/entity/Q1282",75292,163402,5531014,25476023,46.08,21.71,24.37,2.12
+13,2015,"2015-2019","Abruzzo","ITF1","ITF1","http://www.wikidata.org/entity/Q1284",27050,50945,1446050,6146204,53.1,23.53,29.57,2.26
+13,2020,"2020-2024","Abruzzo","ITF1","ITF1","http://www.wikidata.org/entity/Q1284",27698,51146,1312514,5977309,54.15,21.96,32.2,2.47
+14,2015,"2015-2019","Molise","ITF2","ITF2","http://www.wikidata.org/entity/Q1443",9132,17035,358980,1479220,53.61,24.27,29.34,2.21
+14,2020,"2020-2024","Molise","ITF2","ITF2","http://www.wikidata.org/entity/Q1443",10125,18252,315487,1405303,55.47,22.45,33.02,2.47
+15,2015,"2015-2019","Campania","ITF3","ITF3","http://www.wikidata.org/entity/Q1438",125302,208764,7556109,27703825,60.02,27.27,32.75,2.2
+15,2020,"2020-2024","Campania","ITF3","ITF3","http://www.wikidata.org/entity/Q1438",129236,210288,6921576,26904260,61.46,25.73,35.73,2.39
+16,2015,"2015-2019","Puglia","ITF4","ITF4","http://www.wikidata.org/entity/Q1447",84843,136693,4982516,19494508,62.07,25.56,36.51,2.43
+16,2020,"2020-2024","Puglia","ITF4","ITF4","http://www.wikidata.org/entity/Q1447",85567,134199,4477495,18915650,63.76,23.67,40.09,2.69
+17,2015,"2015-2019","Basilicata","ITF5","ITF5","http://www.wikidata.org/entity/Q1452",15053,25953,687071,2730662,58.0,25.16,32.84,2.31
+17,2020,"2020-2024","Basilicata","ITF5","ITF5","http://www.wikidata.org/entity/Q1452",16373,27327,605660,2593977,59.92,23.35,36.57,2.57
+18,2015,"2015-2019","Calabria","ITF6","ITF6","http://www.wikidata.org/entity/Q1458",54995,95490,2405838,9184474,57.59,26.19,31.4,2.2
+18,2020,"2020-2024","Calabria","ITF6","ITF6","http://www.wikidata.org/entity/Q1458",56382,96222,2118834,8808726,58.6,24.05,34.54,2.44
+19,2015,"2015-2019","Sicilia","ITG1","ITG1","http://www.wikidata.org/entity/Q1460",112707,191677,6287100,23967000,58.8,26.23,32.57,2.24
+19,2020,"2020-2024","Sicilia","ITG1","ITG1","http://www.wikidata.org/entity/Q1460",113429,184309,5643847,23204899,61.54,24.32,37.22,2.53
+20,2015,"2015-2019","Sardegna","ITG2","ITG2","http://www.wikidata.org/entity/Q1462",25650,46436,1885407,7942309,55.24,23.74,31.5,2.33
+20,2020,"2020-2024","Sardegna","ITG2","ITG2","http://www.wikidata.org/entity/Q1462",25081,45604,1632335,7685374,55.0,21.24,33.76,2.59
