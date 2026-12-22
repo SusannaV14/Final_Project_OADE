@@ -1,0 +1,15 @@
+Se volete aggiungere le vostre spiegazioni qua fate pure!!!
+
+## **M5: Young people are leaving**
+
+- For every region in Italy (2015-2024) we have a side-by-side comparation of italians in the age range of 18-39 out of the total of those who move between regions or emigrate to other countries (D1), vs the their quota on the total of italian residents (D4 2015-2018+D5 - D6 2019-2024). This mashup has the aim of showing with data why our project focuses on people between 18 and 39 years of age, where the demographic imbalance is the strongest.
+- In Italy, people between the ages of 18 and 39 represent only the 22,5% of residents, but they are also the 51,7% of those who are leaving (2.027.850 out of 3.925.552, ratio 2.29×; never below 2.04× in any region).
+- The North-South Gap: in Southern Italy almost 6 out of 10 departures are young people (59,6%, Apulia is the peak with 62,9%, Campania 60,7&, Sicily 60,1%) versus the 46,5% of Centre-North.
+- Something rather counterintuitive: when considering the imbalance, at the highest place we find Friuli-Venezia-Giulia (2,57x), higher than Apulia (2,55x), because the region is heavily populated by old people (young people represent only the 19,9% of the pop.) but over the half of those leaving are young (51,5%). Liguria is in a similar situation, it's the oldest region in the country (18,6% of young residents, ratio 2,23x, higher than Lombardy 2,07x and Lazio 2,04x).
+
+## **M6: Where do they want to go? And, where do they actually go?**
+
+- This analysis compares the foreign destinations preferred by Italians as identified in Special Eurobarometer 528 (QB12, 2022; a multiple choice survey covering 13 regions), with the actual departures of young people aged 19-39 between 2015 and 2024 (D3; data for 193 countries mapped to the 13 Eurobarometer categories, excluding 8 aggregate sub-totals). This is useful for the project as a descriptive context rather than a statistical test, as the Eurobarometer survey encompasses all working-age groups.
+- Out of the 630.909 departures by young people (an average of 63.091 per year), 79,7% remained in Europe (49,5% in the current EU-27, in UK 20,6%, in Switzerland 9,6%).
+- There is a discrepancy between aspirations and reality: Spain is the most desired destination (18%) but ranks only sixth in terms of actual departures over the decade (6,8%). The UK ranks first in actual departures (20,6%) but fourth in terms of preference (15%), though the annual data reveal a shift following Brexit (by 2024, the UK's share fell to 13,1%, while Spain's rose to 12,5%).
+- Barriers and "invisible" destinations: Germany is in balance (17% desired vs. 15.9% actual); Switzerland (17% vs. 9.6%) and North America (10% vs 5.3%) constrained by costs and visa requirements. Other EU-27 countries (9.8% vs 3%) and Latin America (6.7% vs 3%, partly influences by Italian citizens born abroad), these last two represent a significantly larger share of actual departures than their standinh in the surveys would suggest. 
