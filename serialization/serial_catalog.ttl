@@ -1,0 +1,98 @@
+@prefix cc: <http://creativecommons.org/ns#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcatapit: <http://dati.gov.it/onto/dcatapit#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix oade: <https://github.com/SusannaV14/Final_Project_OADE#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://creativecommons.org/licenses/by/3.0/it/> a cc:License,
+        dct:LicenseDocument ;
+    rdfs:label "Creative Commons Attribution 3.0 Italy (CC BY 3.0 IT)"@en ;
+    cc:legalcode <https://creativecommons.org/licenses/by/3.0/it/legalcode> ;
+    cc:permits cc:DerivativeWorks,
+        cc:Distribution,
+        cc:Reproduction ;
+    cc:requires cc:Attribution,
+        cc:Notice .
+
+<https://creativecommons.org/publicdomain/zero/1.0/> a cc:License,
+        dct:LicenseDocument ;
+    rdfs:label "Creative Commons Zero 1.0 Universal (CC0 1.0)"@en ;
+    cc:legalcode <https://creativecommons.org/publicdomain/zero/1.0/legalcode> ;
+    cc:permits cc:DerivativeWorks,
+        cc:Distribution,
+        cc:Reproduction .
+
+oade:catalog a dcatapit:Catalog,
+        dcat:Catalog ;
+    dct:description "Source datasets and mashups of a project on the mobility of young Italians (aged 18-39) between Italian regions and abroad, 2015-2024. Open Access and Digital Ethics, DHDK, University of Bologna, 2026/27."@en ;
+    dct:identifier "OADE-YouthMobility-Catalog" ;
+    dct:issued "2026-12-28"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-28"^^xsd:date ;
+    dct:publisher oade:team ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:title "Youth mobility in Italy - Dataset catalogue"@en,
+        "Mobilità giovanile in Italia - Catalogo dei dataset"@it ;
+    dcat:dataset oade:D10_EMPLOYEE_INCOME,
+        oade:D12_WIKIDATA_REGIONS,
+        oade:D13_EUROBAROMETER_528,
+        oade:D1_EMIGRANTS,
+        oade:D2_IMMIGRANTS,
+        oade:D3_EMIGRANTS_BY_COUNTRY,
+        oade:D4_RECONSTRUCTED_POPULATION,
+        oade:D5_RESIDENT_POPULATION,
+        oade:D6_FOREIGN_RESIDENTS,
+        oade:D7_UNIVERSITY_STUDENTS,
+        oade:D8_EMPLOYMENT_RATE,
+        oade:D9_POVERTY_RISK,
+        oade:M1_YOUTH_BALANCES,
+        oade:M2_STUDYING_ELSEWHERE,
+        oade:M3_WORK_INCOME_POVERTY,
+        oade:M4_STUDENT_ROUTES,
+        oade:M5_AGE_OF_DEPARTURES,
+        oade:M6_INTENTIONS_AND_DESTINATIONS,
+        oade:REGION_CODES ;
+    prov:wasAttributedTo oade:team ;
+    foaf:homepage <https://github.com/SusannaV14/Final_Project_OADE> .
+
+<https://www.dati.gov.it/iodl/2.0/> a cc:License,
+        dct:LicenseDocument ;
+    rdfs:label "Italian Open Data License 2.0 (IODL 2.0)"@en ;
+    cc:legalcode <https://www.dati.gov.it/content/italian-open-data-license-v20> ;
+    cc:permits cc:DerivativeWorks,
+        cc:Distribution,
+        cc:Reproduction ;
+    cc:requires cc:Attribution .
+
+<https://creativecommons.org/licenses/by/4.0/> a cc:License,
+        dct:LicenseDocument ;
+    rdfs:label "Creative Commons Attribution 4.0 International (CC BY 4.0)"@en ;
+    cc:legalcode <https://creativecommons.org/licenses/by/4.0/legalcode> ;
+    cc:permits cc:DerivativeWorks,
+        cc:Distribution,
+        cc:Reproduction ;
+    cc:requires cc:Attribution,
+        cc:Notice .
+
+<https://github.com/AdrianaMonte> a foaf:Agent ;
+    foaf:name "AdrianaMonte" .
+
+<https://github.com/SusannaV14> a foaf:Agent ;
+    foaf:name "SusannaV14" .
+
+<https://github.com/alicesgarlata> a foaf:Agent ;
+    foaf:name "Alice Sgarlata" .
+
+oade:team a foaf:Agent,
+        foaf:Group ;
+    foaf:homepage <https://github.com/SusannaV14/Final_Project_OADE> ;
+    foaf:member <https://github.com/AdrianaMonte>,
+        <https://github.com/SusannaV14>,
+        <https://github.com/alicesgarlata> ;
+    foaf:name "Youth mobility in Italy - OADE project group" .
+

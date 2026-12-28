@@ -1,0 +1,873 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcatapit: <http://dati.gov.it/onto/dcatapit#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix oade: <https://github.com/SusannaV14/Final_Project_OADE#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+oade:M2_STUDYING_ELSEWHERE a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/IRREG> ;
+    dct:creator <https://github.com/SusannaV14> ;
+    dct:description "For each Italian region and for two five-year periods: share of resident university students enrolled in another region, next to the balance of young people from M1."@en ;
+    dct:identifier "M2_STUDYING_ELSEWHERE" ;
+    dct:issued "2026-12-07"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ITA> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-09"^^xsd:date ;
+    dct:publisher oade:team ;
+    dct:rightsHolder oade:team ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2025"^^xsd:gYear ;
+            dcat:startDate "2015"^^xsd:gYear ] ;
+    dct:title "Do they already leave to study? Students enrolled in another region"@en,
+        "Studiare fuori: studenti iscritti in un'altra regione"@it ;
+    dcat:distribution oade:M2_STUDYING_ELSEWHERE_CSV ;
+    dcat:keyword "Italian regions"@en,
+        "student mobility"@en,
+        "youth mobility"@en ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/EDUC>,
+        <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    prov:generatedAtTime "2026-12-09T17:31:40+01:00"^^xsd:dateTime ;
+    prov:wasAttributedTo <https://github.com/SusannaV14> ;
+    prov:wasDerivedFrom oade:D7_UNIVERSITY_STUDENTS,
+        oade:M1_YOUTH_BALANCES,
+        oade:REGION_CODES .
+
+oade:M3_WORK_INCOME_POVERTY a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/IRREG> ;
+    dct:creator <https://github.com/AdrianaMonte> ;
+    dct:description "For each Italian region and for two five-year periods: employment rate at ages 25-34, at-risk-of-poverty rate and average income from employment (from 2016), next to the balance of young people from M1."@en ;
+    dct:identifier "M3_WORK_INCOME_POVERTY" ;
+    dct:issued "2026-12-06"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ITA> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-06"^^xsd:date ;
+    dct:publisher oade:team ;
+    dct:rightsHolder oade:team ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2024"^^xsd:gYear ;
+            dcat:startDate "2015"^^xsd:gYear ] ;
+    dct:title "Work, income and poverty next to the balance of young people"@en,
+        "Lavoro, redditi e povertà accanto al saldo dei giovani"@it ;
+    dcat:distribution oade:M3_WORK_INCOME_POVERTY_CSV ;
+    dcat:keyword "Italian regions"@en,
+        "employment"@en,
+        "income"@en,
+        "poverty"@en,
+        "youth mobility"@en ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>,
+        <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    prov:generatedAtTime "2026-12-06T20:23:27+01:00"^^xsd:dateTime ;
+    prov:wasAttributedTo <https://github.com/AdrianaMonte> ;
+    prov:wasDerivedFrom oade:D10_EMPLOYEE_INCOME,
+        oade:D8_EMPLOYMENT_RATE,
+        oade:D9_POVERTY_RISK,
+        oade:M1_YOUTH_BALANCES,
+        oade:REGION_CODES .
+
+oade:M4_STUDENT_ROUTES a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/IRREG> ;
+    dct:creator <https://github.com/AdrianaMonte> ;
+    dct:description "For each Italian region and for two five-year periods: students who leave, students who arrive and their balance per 100 resident students, next to the balance of young people from M1; and the ten largest routes between regions."@en ;
+    dct:identifier "M4_STUDENT_ROUTES" ;
+    dct:issued "2026-12-06"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ITA> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-06"^^xsd:date ;
+    dct:publisher oade:team ;
+    dct:rightsHolder oade:team ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2025"^^xsd:gYear ;
+            dcat:startDate "2015"^^xsd:gYear ] ;
+    dct:title "The routes of university students between Italian regions"@en,
+        "Le rotte degli studenti tra le regioni italiane"@it ;
+    dcat:distribution oade:M4_STUDENT_ROUTES_CSV_1,
+        oade:M4_STUDENT_ROUTES_CSV_2 ;
+    dcat:keyword "Italian regions"@en,
+        "student mobility"@en,
+        "university students"@en ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/EDUC>,
+        <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    prov:generatedAtTime "2026-12-06T20:23:27+01:00"^^xsd:dateTime ;
+    prov:wasAttributedTo <https://github.com/AdrianaMonte> ;
+    prov:wasDerivedFrom oade:D7_UNIVERSITY_STUDENTS,
+        oade:M1_YOUTH_BALANCES,
+        oade:REGION_CODES .
+
+oade:M5_AGE_OF_DEPARTURES a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/IRREG> ;
+    dct:creator <https://github.com/alicesgarlata> ;
+    dct:description "For each Italian region and for two five-year periods: share of people aged 18-39 among Italians who move to another region or abroad, compared with their share among Italian residents."@en ;
+    dct:identifier "M5_AGE_OF_DEPARTURES" ;
+    dct:issued "2026-12-22"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ITA> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-22"^^xsd:date ;
+    dct:publisher oade:team ;
+    dct:rightsHolder oade:team ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2024"^^xsd:gYear ;
+            dcat:startDate "2015"^^xsd:gYear ] ;
+    dct:title "Young people are leaving: age of departures and of residents"@en,
+        "Chi parte è giovane: l'età di chi parte e di chi risiede"@it ;
+    dcat:distribution oade:M5_AGE_OF_DEPARTURES_CSV ;
+    dcat:keyword "Italian regions"@en,
+        "age structure"@en,
+        "youth mobility"@en ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    prov:generatedAtTime "2026-12-22T12:07:25+01:00"^^xsd:dateTime ;
+    prov:wasAttributedTo <https://github.com/alicesgarlata> ;
+    prov:wasDerivedFrom oade:D12_WIKIDATA_REGIONS,
+        oade:D1_EMIGRANTS,
+        oade:D4_RECONSTRUCTED_POPULATION,
+        oade:D5_RESIDENT_POPULATION,
+        oade:D6_FOREIGN_RESIDENTS,
+        oade:REGION_CODES .
+
+oade:M6_INTENTIONS_AND_DESTINATIONS a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/IRREG> ;
+    dct:creator <https://github.com/alicesgarlata> ;
+    dct:description "For 13 categories of foreign destinations: share of Italians who prefer them in Special Eurobarometer 528 (2022) and share of Italians aged 18-39 who actually moved there in 2015-2024."@en ;
+    dct:identifier "M6_INTENTIONS_AND_DESTINATIONS" ;
+    dct:issued "2026-12-22"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG>,
+        <http://publications.europa.eu/resource/authority/language/ITA> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-22"^^xsd:date ;
+    dct:publisher oade:team ;
+    dct:rightsHolder oade:team ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2024"^^xsd:gYear ;
+            dcat:startDate "2015"^^xsd:gYear ] ;
+    dct:title "Where do they want to go, and where do they actually go?"@en,
+        "Dove vorrebbero andare, dove vanno"@it ;
+    dcat:distribution oade:M6_INTENTIONS_AND_DESTINATIONS_CSV ;
+    dcat:keyword "Eurobarometer"@en,
+        "country of destination"@en,
+        "emigration"@en,
+        "young people"@en ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    prov:generatedAtTime "2026-12-22T12:06:27+01:00"^^xsd:dateTime ;
+    prov:wasAttributedTo <https://github.com/alicesgarlata> ;
+    prov:wasDerivedFrom oade:D13_EUROBAROMETER_528,
+        oade:D3_EMIGRANTS_BY_COUNTRY .
+
+oade:D10_EMPLOYEE_INCOME_CSV a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: Income from employment declared for tax purposes, by region"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/3.0/it/> ;
+    dct:title "Income from employment declared for tax purposes, by region"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/dataset/D10_reddito_lavoro_dipendente_regioni_2016-2024.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/dataset/D10_reddito_lavoro_dipendente_regioni_2016-2024.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:D12_WIKIDATA_REGIONS_CSV a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: Italian regions on Wikidata: URI, ISTAT code and NUTS 2 code"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dct:title "Italian regions on Wikidata: URI, ISTAT code and NUTS 2 code"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/dataset/D12_risultato_query.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/dataset/D12_risultato_query.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:D13_EUROBAROMETER_528 a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/NEVER> ;
+    dct:description "Survey of 2022 on working abroad: who would consider it, the preferred destinations, the reasons for leaving and the reasons for staying. Results by country, not by region."@en ;
+    dct:identifier "D13_EUROBAROMETER_528" ;
+    dct:issued "2026-12-01"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-01"^^xsd:date ;
+    dct:provenance [ a dct:ProvenanceStatement ;
+            rdfs:label "Extract made by the project group from the published result tables."@en ] ;
+    dct:publisher <http://publications.europa.eu/resource/authority/corporate-body/COMM> ;
+    dct:rightsHolder <http://publications.europa.eu/resource/authority/corporate-body/COMM> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/continent/EUROPE> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2022"^^xsd:gYear ;
+            dcat:startDate "2022"^^xsd:gYear ] ;
+    dct:title "Special Eurobarometer 528: Intra-EU labour mobility after the pandemic"@en ;
+    dcat:distribution oade:D13_EUROBAROMETER_528_CSV_1,
+        oade:D13_EUROBAROMETER_528_CSV_2,
+        oade:D13_EUROBAROMETER_528_CSV_3,
+        oade:D13_EUROBAROMETER_528_CSV_4 ;
+    dcat:keyword "Eurobarometer"@en,
+        "labour mobility"@en,
+        "survey"@en,
+        "working abroad"@en ;
+    dcat:landingPage <https://europa.eu/eurobarometer/surveys/detail/2671> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    prov:wasAttributedTo <http://publications.europa.eu/resource/authority/corporate-body/COMM> ;
+    prov:wasDerivedFrom <https://data.europa.eu/data/datasets/s2671_97_4_sp528_eng> .
+
+oade:D13_EUROBAROMETER_528_CSV_1 a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: Would consider working abroad, by EU country"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Would consider working abroad, by EU country"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/dataset/d13_eurobarometer.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/dataset/d13_eurobarometer.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:D13_EUROBAROMETER_528_CSV_2 a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: QB11B: reasons for not working abroad, Italy and EU-27"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "QB11B: reasons for not working abroad, Italy and EU-27"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/dataset/D13_eurobarometer528_QB11B_IT_completo.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/dataset/D13_eurobarometer528_QB11B_IT_completo.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:D13_EUROBAROMETER_528_CSV_3 a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: QB12: preferred destinations, Italy and EU-27"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "QB12: preferred destinations, Italy and EU-27"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/dataset/D13_eurobarometer528_QB12_IT_completo.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/dataset/D13_eurobarometer528_QB12_IT_completo.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:D13_EUROBAROMETER_528_CSV_4 a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: QB13: reasons for the preferred destination, Italy and EU-27"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "QB13: reasons for the preferred destination, Italy and EU-27"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/dataset/D13_eurobarometer528_QB13_IT_completo.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/dataset/D13_eurobarometer528_QB13_IT_completo.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:D1_EMIGRANTS_CSV a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: Emigrants by province of origin"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Emigrants by province of origin"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/dataset/D1_ISTAT_emigrati.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/dataset/D1_ISTAT_emigrati.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:D2_IMMIGRANTS a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/ANNUAL> ;
+    dct:description "Transfers of residence of Italian citizens into each region and province, from other regions and from abroad, by age class. Values for 2025 are included in the file but not used in the project."@en ;
+    dct:identifier "D2_IMMIGRANTS" ;
+    dct:issued "2026-12-09"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-09"^^xsd:date ;
+    dct:provenance [ a dct:ProvenanceStatement ;
+            rdfs:label "Downloaded from the ISTAT SDMX API on 2026-12-09; values not modified."@en ] ;
+    dct:publisher <http://www.wikidata.org/entity/Q214195> ;
+    dct:rightsHolder <http://www.wikidata.org/entity/Q214195> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2025"^^xsd:gYear ;
+            dcat:startDate "2015"^^xsd:gYear ] ;
+    dct:title "Immigrants by province of destination"@en,
+        "Immigrati - province di destinazione"@it ;
+    dcat:distribution oade:D2_IMMIGRANTS_CSV ;
+    dcat:keyword "internal migration"@en,
+        "return migration"@en,
+        "transfer of residence"@en,
+        "young people"@en ;
+    dcat:landingPage <https://esploradati.istat.it/databrowser/> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    prov:wasAttributedTo <http://www.wikidata.org/entity/Q214195> ;
+    prov:wasDerivedFrom <https://esploradati.istat.it/SDMXWS/rest/data/IT1,28_185_DF_DCIS_MIGRAZIONI_4,1.0/A...DRS+FREIGN.IT.9...../ALL/?startPeriod=2015&endPeriod=2024&format=csv> .
+
+oade:D2_IMMIGRANTS_CSV a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: Immigrants by province of destination"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Immigrants by province of destination"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/dataset/D2_ISTAT_immigrati.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/dataset/D2_ISTAT_immigrati.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:D3_EMIGRANTS_BY_COUNTRY a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/ANNUAL> ;
+    dct:description "Transfers of residence abroad of Italian citizens aged 18-39, by country of destination, for Italy as a whole. Values for 2025 are included in the file but not used in the project."@en ;
+    dct:identifier "D3_EMIGRANTS_BY_COUNTRY" ;
+    dct:issued "2026-12-01"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-01"^^xsd:date ;
+    dct:provenance [ a dct:ProvenanceStatement ;
+            rdfs:label "Downloaded from the ISTAT SDMX API on 2026-11-26; values not modified."@en ] ;
+    dct:publisher <http://www.wikidata.org/entity/Q214195> ;
+    dct:rightsHolder <http://www.wikidata.org/entity/Q214195> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2025"^^xsd:gYear ;
+            dcat:startDate "2015"^^xsd:gYear ] ;
+    dct:title "Emigrants aged 18-39 by country of destination"@en,
+        "Emigrati - paesi di destinazione (18-39 anni)"@it ;
+    dcat:distribution oade:D3_EMIGRANTS_BY_COUNTRY_CSV ;
+    dcat:keyword "country of destination"@en,
+        "emigration"@en,
+        "young people"@en ;
+    dcat:landingPage <https://esploradati.istat.it/databrowser/> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    prov:wasAttributedTo <http://www.wikidata.org/entity/Q214195> ;
+    prov:wasDerivedFrom <https://esploradati.istat.it/SDMXWS/rest/data/IT1,28_185_DF_DCIS_MIGRAZIONI_6,1.0/A.IT...IT.9.Y18-39..../ALL/?startPeriod=2015&endPeriod=2024&format=csv> .
+
+oade:D3_EMIGRANTS_BY_COUNTRY_CSV a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: Emigrants aged 18-39 by country of destination"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Emigrants aged 18-39 by country of destination"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/dataset/D3_ISTAT_emigrati_paesi_destinazione_18-39.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/dataset/D3_ISTAT_emigrati_paesi_destinazione_18-39.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:D4_RECONSTRUCTED_POPULATION_CSV a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: Reconstructed resident population on 1 January, 2015-2019"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Reconstructed resident population on 1 January, 2015-2019"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/dataset/D4_ISTAT_popolazione_ricostruita.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/dataset/D4_ISTAT_popolazione_ricostruita.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:D5_RESIDENT_POPULATION_CSV a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: Resident population on 1 January"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Resident population on 1 January"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/dataset/D5_ISTAT_popolazione_residente.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/dataset/D5_ISTAT_popolazione_residente.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:D6_FOREIGN_RESIDENTS_CSV a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: Foreign residents on 1 January"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Foreign residents on 1 January"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/dataset/D6_ISTAT_stranieri_residenti.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/dataset/D6_ISTAT_stranieri_residenti.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:D7_UNIVERSITY_STUDENTS_CSV a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: University students by region of residence and region of study"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://www.dati.gov.it/iodl/2.0/> ;
+    dct:title "University students by region of residence and region of study"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/dataset/D7_iscritti_residenza_sede_2015-2024.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/dataset/D7_iscritti_residenza_sede_2015-2024.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:D8_EMPLOYMENT_RATE a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/ANNUAL> ;
+    dct:description "Employment rate of people aged 25-34 in Italy and in its NUTS 2 regions, from Eurostat table lfst_r_lfe2emprt."@en ;
+    dct:identifier "D8_EMPLOYMENT_RATE" ;
+    dct:issued "2026-12-02"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ITA> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-02"^^xsd:date ;
+    dct:provenance [ a dct:ProvenanceStatement ;
+            rdfs:label "Extract made by the project group: Italy and Italian regions, ages 25-34, 2015-2024, columns renamed."@en ] ;
+    dct:publisher <http://publications.europa.eu/resource/authority/corporate-body/ESTAT> ;
+    dct:rightsHolder <http://publications.europa.eu/resource/authority/corporate-body/ESTAT> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2024"^^xsd:gYear ;
+            dcat:startDate "2015"^^xsd:gYear ] ;
+    dct:title "Employment rate of people aged 25-34 by region"@en,
+        "Tasso di occupazione 25-34 anni per regione"@it ;
+    dcat:distribution oade:D8_EMPLOYMENT_RATE_CSV ;
+    dcat:keyword "NUTS 2 regions"@en,
+        "employment rate"@en,
+        "young people"@en ;
+    dcat:landingPage <https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emprt/default/table> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>,
+        <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    prov:wasAttributedTo <http://publications.europa.eu/resource/authority/corporate-body/ESTAT> ;
+    prov:wasDerivedFrom <https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emprt/default/table> .
+
+oade:D8_EMPLOYMENT_RATE_CSV a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: Employment rate of people aged 25-34 by region"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Employment rate of people aged 25-34 by region"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/dataset/D8_occupazione_25-34_regioni_2015-2024.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/dataset/D8_occupazione_25-34_regioni_2015-2024.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:D9_POVERTY_RISK a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/ANNUAL> ;
+    dct:description "Share of people with an income below 60% of the national median, in Italy and in its NUTS 2 regions, all ages, from Eurostat table ilc_li41."@en ;
+    dct:identifier "D9_POVERTY_RISK" ;
+    dct:issued "2026-12-02"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ITA> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-06"^^xsd:date ;
+    dct:provenance [ a dct:ProvenanceStatement ;
+            rdfs:label "Extract made by the project group: Italy and Italian regions, 2015-2024, columns renamed."@en ] ;
+    dct:publisher <http://publications.europa.eu/resource/authority/corporate-body/ESTAT> ;
+    dct:rightsHolder <http://publications.europa.eu/resource/authority/corporate-body/ESTAT> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2024"^^xsd:gYear ;
+            dcat:startDate "2015"^^xsd:gYear ] ;
+    dct:title "At-risk-of-poverty rate by region"@en,
+        "Tasso di rischio di povertà per regione"@it ;
+    dcat:distribution oade:D9_POVERTY_RISK_CSV ;
+    dcat:keyword "NUTS 2 regions"@en,
+        "income"@en,
+        "poverty"@en ;
+    dcat:landingPage <https://ec.europa.eu/eurostat/databrowser/view/ilc_li41/default/table> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON>,
+        <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    prov:wasAttributedTo <http://publications.europa.eu/resource/authority/corporate-body/ESTAT> ;
+    prov:wasDerivedFrom <https://ec.europa.eu/eurostat/databrowser/view/ilc_li41/default/table> .
+
+oade:D9_POVERTY_RISK_CSV a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: At-risk-of-poverty rate by region"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "At-risk-of-poverty rate by region"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/dataset/D9_rischio_poverta_regioni_2015-2024.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/dataset/D9_rischio_poverta_regioni_2015-2024.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:M1_YOUTH_BALANCES_CSV a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: To another region or abroad? Migration balances of young Italians by region"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "To another region or abroad? Migration balances of young Italians by region"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/mashup/M1_saldi_giovani_regioni_2015_2024.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/mashup/M1_saldi_giovani_regioni_2015_2024.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:M2_STUDYING_ELSEWHERE_CSV a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: Do they already leave to study? Students enrolled in another region"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Do they already leave to study? Students enrolled in another region"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/mashup/M2_studiare_fuori_2015_2024.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/mashup/M2_studiare_fuori_2015_2024.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:M3_WORK_INCOME_POVERTY_CSV a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: Work, income and poverty next to the balance of young people"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Work, income and poverty next to the balance of young people"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/mashup/M3_lavoro_redditi_poverta_regioni.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/mashup/M3_lavoro_redditi_poverta_regioni.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:M4_STUDENT_ROUTES_CSV_1 a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: Student balance by region and period"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Student balance by region and period"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/mashup/M4_rotte_studenti_regioni.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/mashup/M4_rotte_studenti_regioni.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:M4_STUDENT_ROUTES_CSV_2 a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: The ten largest routes between regions"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "The ten largest routes between regions"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/mashup/M4_corridoi_top10.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/mashup/M4_corridoi_top10.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:M5_AGE_OF_DEPARTURES_CSV a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: Young people are leaving: age of departures and of residents"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Young people are leaving: age of departures and of residents"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/mashup/M5_eta_partenze_2015_2024.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/mashup/M5_eta_partenze_2015_2024.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:M6_INTENTIONS_AND_DESTINATIONS_CSV a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: Where do they want to go, and where do they actually go?"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Where do they want to go, and where do they actually go?"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/mashup/M6_intenzioni_vs_destinazione_2015_2024.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/mashup/M6_intenzioni_vs_destinazione_2015_2024.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:REGION_CODES_CSV a dcatapit:Distribution,
+        dcat:Distribution ;
+    dct:description "CSV file: Lookup table of Italian region codes and names"@en ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Lookup table of Italian region codes and names"@en ;
+    dcat:accessURL <https://github.com/SusannaV14/Final_Project_OADE/blob/main/dataset/codici_regioni.csv> ;
+    dcat:downloadURL <https://raw.githubusercontent.com/SusannaV14/Final_Project_OADE/main/dataset/codici_regioni.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> .
+
+oade:D10_EMPLOYEE_INCOME a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/ANNUAL> ;
+    dct:description "Number of taxpayers, number and amount of incomes from employment and average income from employment, by region, tax years 2016-2024."@en ;
+    dct:identifier "D10_EMPLOYEE_INCOME" ;
+    dct:issued "2026-12-02"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ITA> ;
+    dct:license <https://creativecommons.org/licenses/by/3.0/it/> ;
+    dct:modified "2026-12-02"^^xsd:date ;
+    dct:provenance [ a dct:ProvenanceStatement ;
+            rdfs:label "Extract made by the project group from the yearly files on type of income by region; the average income is the amount divided by the number of incomes."@en ] ;
+    dct:publisher <http://www.wikidata.org/entity/Q1116000> ;
+    dct:rightsHolder <http://www.wikidata.org/entity/Q1116000> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2024"^^xsd:gYear ;
+            dcat:startDate "2016"^^xsd:gYear ] ;
+    dct:title "Income from employment declared for tax purposes, by region"@en,
+        "Dichiarazioni IRPEF per regione: redditi da lavoro dipendente"@it ;
+    dcat:distribution oade:D10_EMPLOYEE_INCOME_CSV ;
+    dcat:keyword "IRPEF"@en,
+        "employment"@en,
+        "income"@en,
+        "tax returns"@en ;
+    dcat:landingPage <https://www1.finanze.gov.it/finanze/analisi_stat/public/index.php?opendata=yes> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ECON> ;
+    prov:wasAttributedTo <http://www.wikidata.org/entity/Q1116000> ;
+    prov:wasDerivedFrom <https://www1.finanze.gov.it/finanze/analisi_stat/public/index.php?opendata=yes> .
+
+oade:D12_WIKIDATA_REGIONS a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/CONT> ;
+    dct:description "Wikidata URI, Italian name, NUTS 2 code (P605) and ISTAT code (P635) of the 20 Italian regions. It links the mashups to the web of data."@en ;
+    dct:identifier "D12_WIKIDATA_REGIONS" ;
+    dct:issued "2026-12-01"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ITA> ;
+    dct:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dct:modified "2026-12-01"^^xsd:date ;
+    dct:provenance [ a dct:ProvenanceStatement ;
+            rdfs:label "Result of the SPARQL query D12_query_regioni.rq, run on 2026-11-26; values not modified."@en ] ;
+    dct:publisher <http://www.wikidata.org/entity/Q180> ;
+    dct:rightsHolder <http://www.wikidata.org/entity/Q180> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:title "Italian regions on Wikidata: URI, ISTAT code and NUTS 2 code"@en,
+        "Regioni italiane su Wikidata: URI, codice ISTAT e codice NUTS 2"@it ;
+    dcat:distribution oade:D12_WIKIDATA_REGIONS_CSV ;
+    dcat:keyword "Italian regions"@en,
+        "Wikidata"@en,
+        "linked open data"@en ;
+    dcat:landingPage <https://www.wikidata.org/wiki/Wikidata:Main_Page> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/REGI> ;
+    prov:wasAttributedTo <http://www.wikidata.org/entity/Q180> ;
+    prov:wasDerivedFrom <https://query.wikidata.org/> ;
+    foaf:page <https://github.com/SusannaV14/Final_Project_OADE/blob/main/dataset/D12_query_regioni.rq> .
+
+oade:D1_EMIGRANTS a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/ANNUAL> ;
+    dct:description "Transfers of residence of Italian citizens out of each region and province, to other regions and abroad, by age class. Values for 2025 are included in the file but not used in the project."@en ;
+    dct:identifier "D1_EMIGRANTS" ;
+    dct:issued "2026-12-09"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-09"^^xsd:date ;
+    dct:provenance [ a dct:ProvenanceStatement ;
+            rdfs:label "Downloaded from the ISTAT SDMX API on 2026-12-09; values not modified."@en ] ;
+    dct:publisher <http://www.wikidata.org/entity/Q214195> ;
+    dct:rightsHolder <http://www.wikidata.org/entity/Q214195> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2025"^^xsd:gYear ;
+            dcat:startDate "2015"^^xsd:gYear ] ;
+    dct:title "Emigrants by province of origin"@en,
+        "Emigrati - province di origine"@it ;
+    dcat:distribution oade:D1_EMIGRANTS_CSV ;
+    dcat:keyword "emigration"@en,
+        "internal migration"@en,
+        "transfer of residence"@en,
+        "young people"@en ;
+    dcat:landingPage <https://esploradati.istat.it/databrowser/> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    prov:wasAttributedTo <http://www.wikidata.org/entity/Q214195> ;
+    prov:wasDerivedFrom <https://esploradati.istat.it/SDMXWS/rest/data/IT1,28_185_DF_DCIS_MIGRAZIONI_7,1.0/A...DRS+FREIGN.IT.9...../ALL/?startPeriod=2015&endPeriod=2024&format=csv> .
+
+oade:D4_RECONSTRUCTED_POPULATION a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/ANNUAL> ;
+    dct:description "Residents on 1 January by territory and single year of age, for Italian citizens and for the total population, reconstructed by ISTAT after the census."@en ;
+    dct:identifier "D4_RECONSTRUCTED_POPULATION" ;
+    dct:issued "2026-12-09"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-09"^^xsd:date ;
+    dct:provenance [ a dct:ProvenanceStatement ;
+            rdfs:label "Downloaded from the ISTAT SDMX API on 2026-12-09; values not modified."@en ] ;
+    dct:publisher <http://www.wikidata.org/entity/Q214195> ;
+    dct:rightsHolder <http://www.wikidata.org/entity/Q214195> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2019"^^xsd:gYear ;
+            dcat:startDate "2015"^^xsd:gYear ] ;
+    dct:title "Reconstructed resident population on 1 January, 2015-2019"@en,
+        "Popolazione residente ricostruita al 1° gennaio, 2015-2019"@it ;
+    dcat:distribution oade:D4_RECONSTRUCTED_POPULATION_CSV ;
+    dcat:keyword "age"@en,
+        "citizenship"@en,
+        "resident population"@en ;
+    dcat:landingPage <https://esploradati.istat.it/databrowser/> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    prov:wasAttributedTo <http://www.wikidata.org/entity/Q214195> ;
+    prov:wasDerivedFrom <https://esploradati.istat.it/SDMXWS/rest/data/IT1,164_164_DF_DCIS_RICPOPRES2011_1,1.0/A..JAN..9.ITL+TOTAL/ALL/?startPeriod=2015&endPeriod=2019&format=csv> .
+
+oade:D5_RESIDENT_POPULATION a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/ANNUAL> ;
+    dct:description "Residents on 1 January by territory and single year of age, from 2019. The project uses the years up to 2024."@en ;
+    dct:identifier "D5_RESIDENT_POPULATION" ;
+    dct:issued "2026-12-09"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-09"^^xsd:date ;
+    dct:provenance [ a dct:ProvenanceStatement ;
+            rdfs:label "Downloaded from the ISTAT SDMX API on 2026-12-09; values not modified."@en ] ;
+    dct:publisher <http://www.wikidata.org/entity/Q214195> ;
+    dct:rightsHolder <http://www.wikidata.org/entity/Q214195> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2026"^^xsd:gYear ;
+            dcat:startDate "2019"^^xsd:gYear ] ;
+    dct:title "Resident population on 1 January"@en,
+        "Popolazione residente al 1° gennaio"@it ;
+    dcat:distribution oade:D5_RESIDENT_POPULATION_CSV ;
+    dcat:keyword "age"@en,
+        "resident population"@en ;
+    dcat:landingPage <https://esploradati.istat.it/databrowser/> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    prov:wasAttributedTo <http://www.wikidata.org/entity/Q214195> ;
+    prov:wasDerivedFrom <https://esploradati.istat.it/SDMXWS/rest/data/IT1,22_289_DF_DCIS_POPRES1_1,1.0/A..JAN.9..99/ALL/?startPeriod=2019&format=csv> .
+
+oade:D6_FOREIGN_RESIDENTS a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/ANNUAL> ;
+    dct:description "Foreign residents on 1 January by territory and single year of age, from 2019. Subtracted from D5, they give the number of Italian residents. The project uses the years up to 2024."@en ;
+    dct:identifier "D6_FOREIGN_RESIDENTS" ;
+    dct:issued "2026-12-09"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-09"^^xsd:date ;
+    dct:provenance [ a dct:ProvenanceStatement ;
+            rdfs:label "Downloaded from the ISTAT SDMX API on 2026-12-09; values not modified."@en ] ;
+    dct:publisher <http://www.wikidata.org/entity/Q214195> ;
+    dct:rightsHolder <http://www.wikidata.org/entity/Q214195> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2026"^^xsd:gYear ;
+            dcat:startDate "2019"^^xsd:gYear ] ;
+    dct:title "Foreign residents on 1 January"@en,
+        "Stranieri residenti al 1° gennaio"@it ;
+    dcat:distribution oade:D6_FOREIGN_RESIDENTS_CSV ;
+    dcat:keyword "age"@en,
+        "foreign residents"@en,
+        "resident population"@en ;
+    dcat:landingPage <https://esploradati.istat.it/databrowser/> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    prov:wasAttributedTo <http://www.wikidata.org/entity/Q214195> ;
+    prov:wasDerivedFrom <https://esploradati.istat.it/SDMXWS/rest/data/IT1,29_7_DF_DCIS_POPSTRRES1_1,1.0/A..JAN.9./ALL/?startPeriod=2019&format=csv> .
+
+<http://publications.europa.eu/resource/authority/corporate-body/COMM> a foaf:Agent ;
+    foaf:name "European Commission" .
+
+<http://www.wikidata.org/entity/Q1116000> a foaf:Agent ;
+    foaf:name "Ministero dell'Economia e delle Finanze - Dipartimento delle Finanze" .
+
+<http://www.wikidata.org/entity/Q180> a foaf:Agent ;
+    foaf:name "Wikimedia Foundation" .
+
+<http://www.wikidata.org/entity/Q3858483> a foaf:Agent ;
+    foaf:name "Ministero dell'Università e della Ricerca - Ufficio statistica (USTAT)" .
+
+oade:D7_UNIVERSITY_STUDENTS a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/ANNUAL> ;
+    dct:description "Students enrolled at Italian universities by region of residence and region of the university, academic years 2015/16 to 2024/25. Online universities are not included."@en ;
+    dct:identifier "D7_UNIVERSITY_STUDENTS" ;
+    dct:issued "2026-12-01"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ITA> ;
+    dct:license <https://www.dati.gov.it/iodl/2.0/> ;
+    dct:modified "2026-12-01"^^xsd:date ;
+    dct:provenance [ a dct:ProvenanceStatement ;
+            rdfs:label "Extract made by the project group from USTAT file 14b: academic years 2015/16 to 2024/25, students summed over degree classes."@en ] ;
+    dct:publisher <http://www.wikidata.org/entity/Q3858483> ;
+    dct:rightsHolder <http://www.wikidata.org/entity/Q3858483> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2025"^^xsd:gYear ;
+            dcat:startDate "2015"^^xsd:gYear ] ;
+    dct:title "University students by region of residence and region of study"@en,
+        "Iscritti per regione di residenza e regione della sede didattica"@it ;
+    dcat:distribution oade:D7_UNIVERSITY_STUDENTS_CSV ;
+    dcat:keyword "higher education"@en,
+        "student mobility"@en,
+        "university students"@en ;
+    dcat:landingPage <https://dati-ustat.mur.gov.it/dataset/iscritti> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/EDUC> ;
+    prov:wasAttributedTo <http://www.wikidata.org/entity/Q3858483> ;
+    prov:wasDerivedFrom <https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/42446e78-9baa-4c82-9c56-251ce43654f4/download/14b_iscrittixresidenzasedecorsoclasse.csv> .
+
+oade:M1_YOUTH_BALANCES a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/IRREG> ;
+    dct:creator <https://github.com/SusannaV14> ;
+    dct:description "For each Italian region and for 2015-2019 and 2020-2024: Italians aged 18-39 who moved to and from other regions and abroad, Italian residents of the same age, and net balances per 1,000 young residents per year."@en ;
+    dct:identifier "M1_YOUTH_BALANCES" ;
+    dct:issued "2026-12-01"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ITA> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-09"^^xsd:date ;
+    dct:publisher oade:team ;
+    dct:rightsHolder oade:team ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:temporal [ a dct:PeriodOfTime ;
+            dcat:endDate "2024"^^xsd:gYear ;
+            dcat:startDate "2015"^^xsd:gYear ] ;
+    dct:title "To another region or abroad? Migration balances of young Italians by region"@en,
+        "Partenze e arrivi per regione: i saldi dei giovani italiani"@it ;
+    dcat:distribution oade:M1_YOUTH_BALANCES_CSV ;
+    dcat:keyword "Italian regions"@en,
+        "migration balance"@en,
+        "youth mobility"@en ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    prov:generatedAtTime "2026-12-09T17:31:40+01:00"^^xsd:dateTime ;
+    prov:wasAttributedTo <https://github.com/SusannaV14> ;
+    prov:wasDerivedFrom oade:D12_WIKIDATA_REGIONS,
+        oade:D1_EMIGRANTS,
+        oade:D2_IMMIGRANTS,
+        oade:D4_RECONSTRUCTED_POPULATION,
+        oade:D5_RESIDENT_POPULATION,
+        oade:D6_FOREIGN_RESIDENTS,
+        oade:REGION_CODES .
+
+oade:REGION_CODES a dcatapit:Dataset,
+        dcat:Dataset,
+        prov:Entity ;
+    dct:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC> ;
+    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/IRREG> ;
+    dct:creator <https://github.com/AdrianaMonte>,
+        <https://github.com/SusannaV14> ;
+    dct:description "For each source, the code or name used for every Italian region and the corresponding ISTAT region code (1-20), used as the common key of the regional mashups."@en ;
+    dct:identifier "REGION_CODES" ;
+    dct:issued "2026-12-09"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ITA> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:modified "2026-12-28"^^xsd:date ;
+    dct:provenance [ a dct:ProvenanceStatement ;
+            rdfs:label "Built from two official ISTAT code lists (CC BY 4.0) and from the region names used in D7 and D10."@en ] ;
+    dct:publisher oade:team ;
+    dct:rightsHolder oade:team ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/ITA> ;
+    dct:title "Lookup table of Italian region codes and names"@en,
+        "Tabella di corrispondenza dei codici e dei nomi delle regioni italiane"@it ;
+    dcat:distribution oade:REGION_CODES_CSV ;
+    dcat:keyword "Italian regions"@en,
+        "lookup table"@en,
+        "region codes"@en ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/REGI> ;
+    prov:wasAttributedTo <https://github.com/AdrianaMonte>,
+        <https://github.com/SusannaV14> ;
+    prov:wasDerivedFrom <https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_ITTER107/latest>,
+        oade:D10_EMPLOYEE_INCOME,
+        oade:D7_UNIVERSITY_STUDENTS,
+        <https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.csv> .
+
+<https://github.com/alicesgarlata> a foaf:Agent ;
+    foaf:name "Alice Sgarlata" .
+
+<http://publications.europa.eu/resource/authority/corporate-body/ESTAT> a foaf:Agent ;
+    foaf:name "Eurostat" .
+
+<https://github.com/AdrianaMonte> a foaf:Agent ;
+    foaf:name "AdrianaMonte" .
+
+<https://github.com/SusannaV14> a foaf:Agent ;
+    foaf:name "SusannaV14" .
+
+oade:team a foaf:Agent,
+        foaf:Group ;
+    foaf:homepage <https://github.com/SusannaV14/Final_Project_OADE> ;
+    foaf:member <https://github.com/AdrianaMonte>,
+        <https://github.com/SusannaV14>,
+        <https://github.com/alicesgarlata> ;
+    foaf:name "Youth mobility in Italy - OADE project group" .
+
+<http://www.wikidata.org/entity/Q214195> a foaf:Agent ;
+    foaf:name "Istituto nazionale di statistica (ISTAT)" .
+
