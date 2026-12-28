@@ -61,3 +61,24 @@ ITF5,D8-D9,17,Basilicata,NUTS2 2021 dell'elenco dei comuni (Basilicata)
 ITF6,D8-D9,18,Calabria,NUTS2 2021 dell'elenco dei comuni (Calabria)
 ITG1,D8-D9,19,Sicilia,NUTS2 2021 dell'elenco dei comuni (Sicilia)
 ITG2,D8-D9,20,Sardegna,NUTS2 2021 dell'elenco dei comuni (Sardegna)
+Piemonte,D10,1,Piemonte,Piemonte
+Valle d'Aosta,D10,2,Valle d'Aosta/Vallée d'Aoste,Valle d'Aosta
+Lombardia,D10,3,Lombardia,Lombardia
+Trentino Alto Adige(P.A.Bolzano),D10,4,Trentino-Alto Adige/Südtirol,Trentino Alto Adige(P.A.Bolzano)
+Trentino Alto Adige(P.A.Trento),D10,4,Trentino-Alto Adige/Südtirol,Trentino Alto Adige(P.A.Trento)
+Veneto,D10,5,Veneto,Veneto
+Friuli Venezia Giulia,D10,6,Friuli-Venezia Giulia,Friuli Venezia Giulia
+Liguria,D10,7,Liguria,Liguria
+Emilia Romagna,D10,8,Emilia-Romagna,Emilia Romagna
+Toscana,D10,9,Toscana,Toscana
+Umbria,D10,10,Umbria,Umbria
+Marche,D10,11,Marche,Marche
+Lazio,D10,12,Lazio,Lazio
+Abruzzo,D10,13,Abruzzo,Abruzzo
+Molise,D10,14,Molise,Molise
+Campania,D10,15,Campania,Campania
+Puglia,D10,16,Puglia,Puglia
+Basilicata,D10,17,Basilicata,Basilicata
+Calabria,D10,18,Calabria,Calabria
+Sicilia,D10,19,Sicilia,Sicilia
+Sardegna,D10,20,Sardegna,Sardegna
