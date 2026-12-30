@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>North or Abroad? Where Young Italians Go and Why (2015–2024)</title>
+  <meta
+    name="description"
+    content="An open data visual essay on youth mobility in Italy (2015–2024), combining cleaned distributions, RDF Data Cube metadata, and ethical-legal documentation."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">OADE &middot; 2015&ndash;2024</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#overview">Overview</a>
+      <a href="#findings">Findings</a>
+      <a href="#regions">Region Explorer</a>
+      <a href="#methodology">Methodology</a>
+      <a href="#catalogue">Data Catalogue</a>
+      <a href="#team">Team</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Visual Essay &middot; Open Access &amp; Digital Ethics</p>
+        <h1>North or Abroad?</h1>
+        <p class="subtitle">Where Young Italians Go and Why (2015&ndash;2024)</p>
+        <p class="lead">
+          <!-- Inserire introduzione breve (2-3 righe) sulla domanda di ricerca -->
+          An open-data inquiry into internal migration, emigration, and university mobility
+          across Italian regions.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#findings">Explore findings</a>
+          <a class="btn btn-ghost" href="#catalogue">Browse data catalogue</a>
+        </div>
+      </div>
+
+      <figure class="hero-plate" aria-label="Cartographic plate">
+        <!-- Sostituire con ./assets/img/hero-plate.svg o mappa interattiva -->
+        <div class="plate-placeholder">
+          <span>Cartographic Plate Slot</span>
+          <small>assets/img/hero-plate.svg</small>
+        </div>
+        <figcaption>Plate I &middot; Placeholder caption for regional mobility flows.</figcaption>
+      </figure>
+    </section>
+
+    <section id="overview" class="section">
+      <p class="section-label">01 &middot; Overview</p>
+      <h2>Framing the question</h2>
+      <div class="prose">
+        <p>
+          <!-- Inserire inquadramento, perimetro temporale e sintesi del fenomeno -->
+          Brief context explaining the scope of the analysis (2015&ndash;2024), the relationship
+          between internal movements and departures abroad, and why pairing administrative records
+          with perception data matters.
+        </p>
+      </div>
+    </section>
+
+    <section id="findings" class="section">
+      <p class="section-label">02 &middot; Key Findings</p>
+      <h2>Patterns across the six mashups</h2>
+
+      <article class="finding-block">
+        <div class="finding-text">
+          <span class="tag">M1 &middot; Internal / Abroad Balances</span>
+          <h3>Headline for M1 finding</h3>
+          <p><!-- Commento editoriale leggibile anche senza aprire il CSV --></p>
+        </div>
+        <div class="chart-slot" id="chart-m1" data-dataset="m1">
+          <span>Chart slot: M1</span>
+        </div>
+      </article>
+
+      <article class="finding-block">
+        <div class="finding-text">
+          <span class="tag">M2 &middot; University Mobility</span>
+          <h3>Headline for M2 finding</h3>
+          <p><!-- Commento editoriale --></p>
+        </div>
+        <div class="chart-slot" id="chart-m2" data-dataset="m2">
+          <span>Chart slot: M2</span>
+        </div>
+      </article>
+
+      <article class="finding-block">
+        <div class="finding-text">
+          <span class="tag">M3 &middot; Labor / Income</span>
+          <h3>Headline for M3 finding</h3>
+          <p><!-- Commento editoriale --></p>
+        </div>
+        <div class="chart-slot" id="chart-m3" data-dataset="m3">
+          <span>Chart slot: M3</span>
+        </div>
+      </article>
+
+      <article class="finding-block">
+        <div class="finding-text">
+          <span class="tag">M4 &middot; Student Corridors</span>
+          <h3>Headline for M4 finding</h3>
+          <p><!-- Commento editoriale --></p>
+        </div>
+        <div class="chart-slot" id="chart-m4" data-dataset="m4">
+          <span>Chart slot: M4</span>
+        </div>
+      </article>
+
+      <article class="finding-block">
+        <div class="finding-text">
+          <span class="tag">M5 &middot; Youth Departure Share</span>
+          <h3>Headline for M5 finding</h3>
+          <p><!-- Commento editoriale --></p>
+        </div>
+        <div class="chart-slot" id="chart-m5" data-dataset="m5">
+          <span>Chart slot: M5</span>
+        </div>
+      </article>
+
+      <article class="finding-block">
+        <div class="finding-text">
+          <span class="tag">M6 &middot; Preferences vs. Actual Emigration</span>
+          <h3>Headline for M6 finding</h3>
+          <p><!-- Confronto tra intenzioni (Eurobarometer 528) e dati osservati --></p>
+        </div>
+        <div class="chart-slot" id="chart-m6" data-dataset="m6">
+          <span>Chart slot: M6</span>
+        </div>
+      </article>
+    </section>
+
+    <section id="regions" class="section">
+      <p class="section-label">03 &middot; Region Explorer</p>
+      <h2>Inspect a single region</h2>
+      <div class="lookup-panel">
+        <label for="region-select">Select region</label>
+        <select id="region-select" name="region">
+          <option value="">&mdash; Choose a region &mdash;</option>
+          <!-- Popolato da assets/js/lookup.js tramite data/lookup/ -->
+        </select>
+        <div id="region-output" class="lookup-output" aria-live="polite">
+          <p class="muted">Select a region to load its summary indicators from <code>data/lookup/</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="methodology" class="section">
+      <p class="section-label">04 &middot; Methodology &amp; Documentation</p>
+      <h2>Pipeline, quality, and ethics</h2>
+      <div class="card-grid">
+        <article class="info-card">
+          <h3>Data cleaning &amp; mashups</h3>
+          <p>Reproducible KNIME workflows and scripts documented under <code>workflows/</code>.</p>
+        </article>
+        <article class="info-card">
+          <h3>Semantic modeling</h3>
+          <p>RDF Data Cube and DCAT-AP metadata descriptions stored in <code>data/rdf/</code> and <code>metadata/</code>.</p>
+        </article>
+        <article class="info-card">
+          <h3>Hybrid-model report</h3>
+          <p>Quality, legal, ethical, and technical analyses available in <code>docs/</code>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="catalogue" class="section">
+      <p class="section-label">05 &middot; Data Catalogue</p>
+      <h2>Distributions &amp; provenance</h2>
+      <p class="muted">
+        Output distributions are prepared for open reuse under <strong>CC BY 4.0</strong>,
+        with provenance recorded alongside each source in <code>metadata/</code>.
+      </p>
+      <div class="table-wrap">
+        <table class="catalogue-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Dataset / Mashup</th>
+              <th>Primary Source</th>
+              <th>CSV</th>
+              <th>RDF</th>
+              <th>License</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>M1</code></td>
+              <td>Internal / Abroad balances</td>
+              <td>ISTAT <!-- confermare fonte esatta --></td>
+              <td><a href="./data/mashups/">data/mashups/</a></td>
+              <td><a href="./data/rdf/">data/rdf/</a></td>
+              <td>CC BY 4.0</td>
+            </tr>
+            <tr>
+              <td><code>M2</code></td>
+              <td>University mobility</td>
+              <td><!-- fonte da metadata/ --></td>
+              <td><a href="./data/mashups/">data/mashups/</a></td>
+              <td><a href="./data/rdf/">data/rdf/</a></td>
+              <td>CC BY 4.0</td>
+            </tr>
+            <tr>
+              <td><code>M3</code></td>
+              <td>Labor / Income</td>
+              <td><!-- fonte da metadata/ --></td>
+              <td><a href="./data/mashups/">data/mashups/</a></td>
+              <td><a href="./data/rdf/">data/rdf/</a></td>
+              <td>CC BY 4.0</td>
+            </tr>
+            <tr>
+              <td><code>M4</code></td>
+              <td>Student corridors</td>
+              <td><!-- fonte da metadata/ --></td>
+              <td><a href="./data/mashups/">data/mashups/</a></td>
+              <td><a href="./data/rdf/">data/rdf/</a></td>
+              <td>CC BY 4.0</td>
+            </tr>
+            <tr>
+              <td><code>M5</code></td>
+              <td>Youth departure share</td>
+              <td><!-- fonte da metadata/ --></td>
+              <td><a href="./data/mashups/">data/mashups/</a></td>
+              <td><a href="./data/rdf/">data/rdf/</a></td>
+              <td>CC BY 4.0</td>
+            </tr>
+            <tr>
+              <td><code>M6</code></td>
+              <td>Preferences vs. actual emigration</td>
+              <td>Eurobarometer 528 <!-- + fonte flussi --></td>
+              <td><a href="./data/mashups/">data/mashups/</a></td>
+              <td><a href="./data/rdf/">data/rdf/</a></td>
+              <td>CC BY 4.0</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="team" class="section">
+      <p class="section-label">06 &middot; Statement of Responsibility</p>
+      <h2>Team contributions</h2>
+      <div class="table-wrap">
+        <table class="catalogue-table">
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Primary Responsibilities</th>
+              <th>Artifacts / Sections</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Alice</td>
+              <td><!-- Confermare ripartizione definitiva --></td>
+              <td><!-- es. file/sezioni --></td>
+            </tr>
+            <tr>
+              <td>Susanna</td>
+              <td><!-- Confermare ripartizione definitiva --></td>
+              <td><!-- es. file/sezioni --></td>
+            </tr>
+            <tr>
+              <td>Adriana</td>
+              <td><!-- Confermare ripartizione definitiva --></td>
+              <td><!-- es. file/sezioni --></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Open Access &amp; Digital Ethics &middot; University of Bologna &middot; <code>Final_Project_OADE</code></p>
+    <p>Released under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</p>
+  </footer>
+
+  <script src="./assets/js/main.js" defer></script>
+  <script src="./assets/js/charts.js" defer></script>
+  <script src="./assets/js/lookup.js" defer></script>
+</body>
+</html>
